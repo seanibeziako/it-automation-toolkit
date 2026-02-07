@@ -1,0 +1,31 @@
+================================================
+   OFFBOARDING REPORT
+   2026-02-07 14:00:00
+================================================
+
+User:       jdoe (John Doe)
+Department: Sales
+Reason:     Voluntary resignation
+Processed:  sibeziako
+
+ACTIONS COMPLETED:
+  [Done] Account disabled
+  [Done] Password randomized
+  [Done] Removed from group: Sales-Department
+  [Done] Removed from group: CRM-Users
+  [Done] Removed from group: VPN-Users
+  [Done] Removed from group: All-Employees
+  [Done] Moved to OU: Disabled Users
+  [Done] Home folder backed up to: \\fileserver\backups\offboarded\jdoe_20260207
+
+MANUAL STEPS REQUIRED:
+  [ ] Collect laptop and peripherals
+  [ ] Revoke badge/physical access
+  [ ] Remove from email distribution lists
+  [ ] Transfer mailbox data to manager
+  [ ] Cancel software licenses (Salesforce, Slack)
+  [ ] Remove from shared mailboxes
+  [ ] Update org chart
+  [ ] Notify department head
+
+================================================

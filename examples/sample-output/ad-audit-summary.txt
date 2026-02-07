@@ -1,0 +1,31 @@
+================================================
+   ACTIVE DIRECTORY SECURITY AUDIT
+   Target: contoso.local
+   2026-02-07 16:00:00
+================================================
+
+   --- Password Policy Violations ---
+   [!!] svc-backup: Password Never Expires (Service Account)
+   [!!] admin.old: Password Never Expires (Last login: 2025-08-12)
+   [!!] printer-svc: Password Never Expires (Service Account)
+
+   --- Inactive Accounts (90+ days) ---
+   [!!] jdoe: Last login 142 days ago (2025-09-18)
+   [!!] temp.contractor1: Last login 203 days ago (2025-07-19)
+   [!!] mgarcia: Last login 96 days ago (2025-11-03)
+
+   --- No Manager Assigned ---
+   [!!] svc-backup
+   [!!] temp.contractor1
+   [!!] intern.2025
+
+   --- Privileged Group Members ---
+   [**] Domain Admins: admin, sibeziako (2 members)
+   [**] Enterprise Admins: admin (1 member)
+   [**] Schema Admins: admin (1 member)
+
+  =============================================
+   RISK SCORE: 62 / 100 (MODERATE)
+   Findings: 3 password issues, 3 inactive, 3 no manager
+   Action: Review and remediate flagged accounts
+  =============================================

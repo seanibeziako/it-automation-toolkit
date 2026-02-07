@@ -1,0 +1,17 @@
+SYSTEM HEALTH REPORT
+Target: WORKSTATION-01
+Generated: 2026-02-07 10:30:15
+Overall: REVIEW WARNINGS
+---
+CPU Usage: 23% [PASS]
+Memory: 6.2/16.0 GB (39%) [PASS]
+Disk C:: 89.4/237.9 GB (38% free) [PASS]
+Disk D:: 12.1/100.0 GB (12% free) [WARN]
+Uptime: 5d 12h 30m [PASS]
+Network Ethernet: 1 Gbps [PASS]
+Critical Events (24h): 3 [WARN]
+Service Windows Management Instrumentation: Running [PASS]
+Service Windows Update: Running [PASS]
+Service Windows Event Log: Running [PASS]
+Service Print Spooler: Running [PASS]
+Service Windows Time: Running [PASS]
